@@ -1,0 +1,51 @@
+9011696|Slow Cooker BBQ Ribs|Tender ribs under a dark, sticky glaze.|q
+9011631|Slow Cooker Honey Glazed Ribs|Sweet, savory, and falling right off the bone.|q
+9011615|Slow Cooker Sticky Ribs|Glossy, sticky, and fork tender all the way through.|q
+9219619|Low and Slow Barbecue Ribs|Dark, peppery outside with tender meat inside.|q
+9210568|Slow Cooker Ribs and Fries|Saucy, tender ribs next to crispy golden fries.|q
+9011620|Slow Cooker Brown Sugar Pork Loin|Juicy slices with a sweet, caramelized edge.|q
+9082787|Slow Cooker Roast Pork Sandwiches|Thick, juicy slices stacked on soft bread.|q
+9327468|Slow Cooker Shredded Beef Tacos|Juicy shredded beef with fresh onion and cilantro.|qs
+9291631|Slow Cooker Chili Cheese Dogs|Meaty chili and melted cheddar over a juicy hot dog.|q
+9363658|Slow Cooker Holiday Ham|A shiny, caramelized outside and juicy, tender ham.|qs
+9227132|Slow Cooker Pork Belly|Glossy, tender pork in a rich, savory sauce.|q
+9129579|Slow Cooker Lamb Shanks|Fall-off-the-bone lamb with sweet cherry tomatoes.|q
+9210336|Slow Cooker Beef Stew|Tender beef, potatoes, carrots, and sweet peas.|sq
+9215595|Slow Cooker Beef and Potatoes|Fork-tender beef and potatoes in a rich sauce.|sq
+9011661|Slow Cooker Lamb Stew|Tender lamb with sweet carrots in a savory gravy.|sq
+9305102|Slow Cooker Beef and Gravy|Tender strips of beef in a dark, glossy gravy.|sq
+9227137|Slow Cooker Beef Tips|Tender bites of beef with a deep, savory flavor.|sq
+9358776|Slow Cooker Beef Chili|Hearty beef, beans, and tomato with a gentle kick.|sq
+9004565|Slow Cooker Chicken Stew|Tender chicken in a warm, savory broth.|s
+9228019|Slow Cooker Tomato Chicken|Tender chicken in a rich, savory tomato sauce.|s
+9002642|Slow Cooker Potato Soup|Tender potatoes and carrots in a warm broth.|s
+9004658|Slow Cooker Meat Sauce|Savory ground beef simmered with sweet tomatoes.|s
+9339714|Slow Cooker Spaghetti Sauce|Rich, meaty sauce and a big handful of cheese.|s
+9355720|Slow Cooker Meatballs|Juicy meatballs in a slow simmered tomato sauce.|s
+9064901|Slow Cooker Chicken Parmesan|Tender chicken covered in bright tomato sauce.|s
+9359755|Slow Cooker Chicken Mushroom Pasta|Tender chicken and mushrooms in a light, creamy sauce.|s
+9359761|Slow Cooker Tuscan Chicken Pasta|Golden chicken, juicy tomatoes, and fresh herbs over pasta.|s
+9266742|Slow Cooker Jambalaya|Plump shrimp, smoky sausage, and seasoned rice.|s
+9385599|Slow Cooker Chicken Enchiladas|Cheesy enchiladas with rice and hearty beans.|s
+9303831|Slow Cooker Ramen|Springy noodles, savory broth, and a jammy egg.|s
+9375947|Slow Cooker Eggplant Tomato Stew|Silky eggplant in a thick, rich tomato sauce.|s
+9389583|Slow Cooker Turkey Breast|Juicy, herb-crusted slices that carve like a dream.|sq
+9389581|Slow Cooker Stuffed Turkey Roll|Tender turkey wrapped around a savory herb stuffing.|s
+9389570|Slow Cooker Apple Crumble|Bubbling apples under a buttery, crunchy topping.|d
+9389564|Slow Cooker Sticky Toffee Pudding|Warm, tender cake soaked in buttery caramel.|d
+9353572|Slow Cooker Berry Cobbler|Bubbling berries, melting vanilla, and a honey drizzle.|d
+9353574|Slow Cooker Hot Fudge Sauce|Warm, glossy chocolate over creamy vanilla ice cream.|d
+9202246|Slow Cooker Vanilla Pudding|Silky vanilla cream with fresh, sweet blueberries.|d
+9389558|Slow Cooker Hot Chocolate|Rich cocoa piled high with whipped cream and marshmallows.|d
+9387363|Slow Cooker Spiced Cocoa|Warm, chocolatey, and finished with a swirl of cream.|d
+9394378|Slow Cooker Marshmallow Cocoa|Creamy, steamy cocoa with soft, melting marshmallows.|d
+9389562|Slow Cooker Brownies|Fudgy, chewy brownies under a river of warm chocolate.|d
+9373543|Slow Cooker Chocolate Cake|Deep, soft, and seriously chocolatey.|d
+9389560|Slow Cooker Chocolate Fondue|Juicy strawberries dipped in smooth, glossy chocolate.|d
+9367301|Slow Cooker Lemon Thyme Cake|Soft, buttery, and finished with fresh thyme.|d
+9373533|Slow Cooker Lemon Cake|Tender, buttery cake with fresh lemon.|d
+9357745|Slow Cooker Cinnamon Rolls|Soft, gooey swirls with sweet, creamy icing.|d
+9373534|Slow Cooker Almond Cake|Soft cake under crunchy, golden almonds.|d
+9389568|Slow Cooker Fruitcake|Moist, spiced, and covered in snowy white icing.|d
+9389584|Slow Cooker Herb Turkey|Juicy, tender meat with butter and fresh herbs.|s
+
