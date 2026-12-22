@@ -1,6 +1,5 @@
 flowham1|Slow Cooker Honey Glazed Ham|Eight-pound spiral ham. One cup brown sugar. Half cup honey.|s
 flowribs1|Slow Cooker BBQ Ribs|Three pounds ribs. Half cup brown sugar. Two cups barbecue sauce.|q
-flowlava1|Slow Cooker Chocolate Lava Cake|One box chocolate cake mix. Three eggs. Two cups chocolate chips.|d
 7011696|Slow Cooker BBQ Ribs|Three pounds ribs. One cup barbecue sauce. Half cup brown sugar.|q
 7011631|Slow Cooker Honey Glazed Ribs|Three pounds ribs. Half cup honey. Quarter cup soy sauce.|q
 7011615|Slow Cooker Sticky Ribs|Two pounds ribs. One cup barbecue sauce. Two tablespoons sesame seeds.|q
