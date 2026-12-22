@@ -1,0 +1,17 @@
+name: Contact sheets
+on:
+  push:
+    paths: ["pick/**"]
+permissions:
+  contents: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python pick/sheet.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view sheets || gh release create sheets --title "Contact sheets" --notes "For choosing videos" --prerelease
+          gh release upload sheets sheet*.jpg --clobber

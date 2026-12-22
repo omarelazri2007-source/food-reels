@@ -1,5 +1,8 @@
 name: Add voice to reels
-on: [push, workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    paths: ["render.py", "scripts.txt"]
 permissions:
   contents: write
 jobs:
