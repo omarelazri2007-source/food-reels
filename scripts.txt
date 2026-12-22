@@ -1,90 +1,62 @@
-382181|2026/10/11/382181|Baked Macaroni and Cheese|This is what a pan of pure comfort looks like!|Golden, crunchy top with creamy, cheesy macaroni underneath.
-302135|2025/09/06/302135|Extra Cheesy Pepperoni Pizza|Oh wow, look at that cheese pull!|Stretchy mozzarella, crispy pepperoni, and a golden crust.
-143100|2022/12/15/143100-781982612|Loaded Pan Pizza|One slice, and nobody is calling for delivery!|Thick, cheesy, and piled high right to the edge.
-136431|2022/10/25/136431-764388076|Deep Dish Pizza|Forget thin crust, this one needs a fork!|A buttery crust packed deep with melted cheese.
-365720|2026/07/23/365720|Crispy Edge Pepperoni Pizza|The crispy cheesy edge is the best part, no question!|Bubbling cheese and pepperoni in every single bite.
-375390|2026/09/09/375390|Skillet Pepperoni Pizza|Friday night just got an upgrade!|Blistered crust, melted cheese, and plenty of pepperoni.
-353257|2026/05/17/353257|Margherita Pizza|Five simple ingredients, and it tastes like Italy!|Sweet tomato, creamy mozzarella, and fresh basil.
-149678|2023/02/07/149678-796691098|Classic Pepperoni Pizza|Is there anything better than pizza hot from the oven?|Gooey cheese and crispy little pepperoni cups.
-86799|2021/08/29/86799-594417065|Cheesy White Pizza|No red sauce, and you will not miss it!|A crisp crust under a golden blanket of mozzarella.
-6079|2016/10/22/6079-188582336|Homemade Cheese Pizza|Feed the whole crew with just one pan!|Tangy tomato sauce under a mountain of cheese.
-355720|2026/05/31/355720|Spaghetti and Meatballs|The Sunday classic that never gets old!|Tender meatballs over saucy, twirly spaghetti.
-339714|2026/03/11/339714|Spaghetti with Meat Sauce|Watch that parmesan fall like snow!|Rich, meaty sauce and a big handful of cheese.
-33431|2020/03/09/33431-397128373|Fettuccine Alfredo|The creamiest pasta you can make in one pan!|Silky, buttery sauce clinging to every noodle.
-250276|2025/01/02/250276|Garlic and Olive Oil Spaghetti|Empty fridge? You can still make this tonight!|Garlicky, glossy, and ready in minutes.
-376594|2026/09/15/376594|Garlic Butter Noodles|Four ingredients, and the pot is always empty!|Tender noodles tossed in warm garlic butter.
-4658|2016/08/20/4658-179633575|Hearty Beef Pasta Sauce|Stop buying the jar, this one is so easy!|Savory ground beef simmered with sweet tomatoes.
-153727|2023/03/07/153727-806178024|Creamy Tomato Chicken|Get the bread ready, because you'll want every drop!|Tender chicken in a rich, creamy tomato sauce.
-64901|2021/02/11/64901-511355236|Chicken Parmesan|Better than the restaurant, and half the price!|Crispy chicken covered in bright tomato sauce.
-7271|2017/01/12/7271-199224769|Crispy Breaded Cutlets|Hear that crunch? Dinner is almost ready!|Golden, crispy coating with a juicy center.
-11674|2017/08/30/11674-231758834|Crispy Fried Chicken|That crust is what dreams are made of!|Crunchy on the outside, juicy all the way through.
-79170|2021/06/27/79170-568265347|Chicken Nuggets and Fries|The homemade nuggets kids actually ask for!|Crispy, golden, and perfect for dipping.
-237705|2024/10/23/237705|BBQ Grilled Chicken|This is the smell that brings the neighbors over!|Smoky, charred skin and juicy chicken.
-12850|2017/11/08/12850-242215666|Flame Grilled Chicken Legs|The cheapest cut makes the best barbecue!|Crispy, smoky skin and tender, juicy meat.
-11679|2017/08/30/11679-231758858|Chicken Skewers with Veggies|Dinner on a stick, and zero complaints!|Juicy grilled chicken with sweet, tender vegetables.
-228019|2024/08/23/228019|Tomato Braised Chicken|One pan, one hour, and one happy family!|Tender chicken bubbling in a savory tomato sauce.
-4565|2016/08/18/4565-179384351|Homestyle Chicken Stew|A bowl of this fixes just about any day!|Tender chicken in a warm, savory broth.
-11696|2017/08/30/11696-231758968|Sticky BBQ Ribs|You're going to need a whole stack of napkins!|Tender ribs under a dark, sticky glaze.
-11631|2017/08/29/11631-231581043|Honey Glazed Ribs|The shine on these ribs says it all!|Sweet, savory, and falling right off the bone.
-219619|2024/07/05/219619|Slow Smoked Ribs|Low and slow, and so worth the wait!|A smoky, crackly bark with tender meat inside.
-346604|2026/04/15/346604|Backyard Grilled Ribs|Grill season is a state of mind!|Smoky, juicy ribs right off the hot coals.
-210568|2024/05/03/210568|BBQ Ribs and Fries|The combo nobody ever turns down!|Saucy, tender ribs next to crispy golden fries.
-227108|2024/08/18/227108|Grilled Pork Belly Bites|Warning, these disappear right off the grill!|Crispy, caramelized edges and juicy centers.
-210331|2024/05/02/210331|Pan Seared Pork Chops|The secret to juicy pork chops is right here!|A golden brown crust and tender, juicy meat.
-128130|2022/08/17/128130-740906921|Smoky Roast Pork|Look at that crust on the outside!|Tender, juicy slices with a deep, smoky flavor.
-14133|2018/02/05/14133-254487725|Oven Roasted Pork Loin|Sunday dinner that practically cooks itself!|Golden outside, juicy inside, and full of herbs.
-82787|2021/07/26/82787-580050833|Roast Pork Sandwich|This is not your average lunch sandwich!|Thick, juicy slices stacked on soft bread.
-284|2015/08/10/284-135881553|Flame Grilled Steak|This is how you light up steak night!|Smoky, charred edges and a juicy center.
-312398|2025/10/28/312398|Grilled Kabobs with Peppers|Summer on a stick, any time of year!|Smoky meat, sweet peppers, and charred onions.
-127271|2022/08/09/127271-738105445|BBQ Pork Skewers|Make double, because one is never enough!|Caramelized, smoky, and dripping with flavor.
-300986|2025/08/31/300986|Grilled Sausages|That sizzle is calling your name!|Snappy, smoky, and perfectly charred.
-14423|2018/02/21/14423-257068818|Pan Grilled Bratwurst|No grill? No problem for these brats!|Golden, juicy sausages with a perfect snap.
-26942|2019/09/17/26942-361277951|Mixed Grill Platter|Everything on the grill, and everyone at the table!|Smoky sausages, juicy meat, and golden edges.
-319445|2025/12/02/319445|Perfect Fried Bacon|Nobody sleeps in when this is cooking!|Crispy, smoky, and golden from end to end.
-228010|2024/08/23/228010|Bacon and Onion Skillet|Two ingredients that make everything better!|Smoky bacon with sweet, golden onions.
-210336|2024/05/02/210336|Beef and Vegetable Stew|The coziest pot on the stove tonight!|Tender beef, potatoes, carrots, and sweet peas.
-215595|2024/06/06/215595|Rustic Beef and Potato Stew|One pot, and the whole house smells amazing!|Fork-tender beef and potatoes in a rich sauce.
-11661|2017/08/30/11661-231777529|Slow Cooked Lamb Stew|Let it simmer, and let it do all the work!|Tender lamb with sweet carrots in a savory gravy.
-15736|2018/04/22/15736-266058875|Meat and Potato Skillet|Meat and potatoes, all in one skillet!|Golden potatoes and savory meat with fresh herbs.
-228017|2024/08/23/228017|Crispy Skillet Potatoes|The side dish that steals the whole show!|Golden, crispy edges and fluffy centers.
-2642|2016/04/02/2642-161442838|Homemade Potato Soup|When it's cold outside, this is the answer!|Tender potatoes and carrots in a warm broth.
-386584|2026/11/02/386584|Homemade French Fries|Skip the drive-through fries for good!|Crispy, golden, and fluffy in the middle.
-214512|2024/05/30/214512|Extra Crispy Fries|Listen for the crunch on these!|Shatteringly crisp outside and soft inside.
-307837|2025/10/04/307837|Loaded Cheeseburger|Now that is a serious burger!|Juicy beef, melted cheese, and all the toppings.
-347234|2026/04/17/347234|Diner Style Cheeseburger|The diner burger, right in your own kitchen!|A juicy patty, melted cheese, and crispy fries.
-362785|2026/07/08/362785|Classic Backyard Burger|Simple, juicy, and done just right!|Seared beef, crisp lettuce, and ripe tomato.
-347265|2026/04/17/347265|Avocado Burger|One creamy topping changes everything!|A juicy patty with cool, buttery avocado.
-124830|2022/07/20/124830-732633115|Flame Grilled Burger Patties|The flame is where the flavor happens!|Smoky, charred outside and juicy inside.
-221199|2024/07/14/221199|Pan Fried Fish|Crispy fish at home is easier than you think!|A golden, crackly crust with flaky fish inside.
-11607|2017/08/29/11607-231571864|Butter Baked Lobster Tail|Fancy dinner, no reservation needed!|Sweet, tender lobster with a savory topping.
-266742|2025/03/22/266742|Shrimp and Sausage Rice|One pot packed with big, bold flavor!|Plump shrimp, smoky sausage, and seasoned rice.
-303831|2025/09/13/303831|Easy Homemade Ramen|Turn a simple noodle night into this!|Springy noodles, savory broth, and a jammy egg.
-367548|2026/07/30/367548|Crispy Edge Fried Egg|Those lacy, crispy edges are everything!|A golden, runny yolk with crunchy edges.
-155446|2023/03/20/155446-809999446|Sunny Side Up Eggs|The easiest breakfast win of your whole week!|Tender whites and bright, golden yolks.
-1012|2015/10/16/1012-142621206|Avocado Toast|Five minutes, and breakfast looks this good!|Creamy avocado on warm, crunchy bread.
-376141|2026/09/13/376141|Holiday Turkey Dinner|The whole holiday table in one look!|Golden turkey with all the classic sides.
-261566|2025/02/28/261566|Grilled Garlic Flatbread|Soft, warm bread, and no oven at all!|Pillowy, charred, and brushed with garlic.
-308696|2025/10/08/308696|Pancakes with Maple Syrup|This stack is worth getting up for!|Fluffy, golden, and dripping with maple syrup.
-290670|2025/07/11/290670|Chocolate Sauce Pancakes|Breakfast or dessert? Honestly, who cares!|Fluffy pancakes under warm, glossy chocolate.
-208754|2024/04/20/208754|Crispy Golden Waffles|Every little pocket is ready for syrup!|Crisp outside, light and fluffy inside.
-357745|2026/06/10/357745|Glazed Cinnamon Rolls|Can you smell the cinnamon from there?|Soft, gooey swirls with sweet, creamy icing.
-191429|2023/11/30/191429-890109730|Chocolate Chip Cookies|The cookie jar will not survive the day!|Crisp edges, chewy centers, and lots of chocolate.
-373560|2026/08/31/373560|Chocolate Filled Cookies|Two cookies, one very chocolatey secret!|Tender cookies around a smooth chocolate filling.
-373559|2026/08/31/373559|Powdered Sugar Ring Cookies|They melt before you can even chew!|Buttery, delicate, and snowy with sugar.
-373556|2026/08/31/373556|Almond Biscotti|Your coffee has been waiting for this!|Crunchy, golden, and full of toasted almonds.
-373555|2026/08/31/373555|Bakery Style Butter Cookies|One dough, and a whole tray of cookies!|Buttery, crisp, and lightly dusted with sugar.
-373543|2026/08/31/373543|Rich Chocolate Cake|If you love chocolate, stop right here!|Deep, moist, and seriously chocolatey.
-248474|2024/12/24/248474|Chocolate Layer Cake|Wait for that chocolate drip!|Moist chocolate layers with fluffy cream.
-292739|2025/07/22/292739|Chocolate Drip Cake|You can absolutely decorate a cake like this!|Smooth frosting with a glossy chocolate drip.
-373540|2026/08/31/373540|Citrus Sponge Cake|This cake is as soft as a cloud!|Light, airy, and dusted with sugar.
-373533|2026/08/31/373533|Lemon Drizzle Cake|One bite tastes like pure sunshine!|Tender, buttery cake with bright, fresh lemon.
-373534|2026/08/31/373534|Toasted Almond Cake|The bakery smell, right in your kitchen!|Soft cake under crunchy, golden almonds.
-373541|2026/08/31/373541|Mini Bundt Cakes|Everybody gets their very own cake!|Tender, golden, and dusted with powdered sugar.
-71745|2021/04/21/71745-539969566|Mirror Glaze Mousse Cake|Watch this glaze, it's so satisfying!|Silky mousse under a shiny, smooth glaze.
-382090|2026/10/11/382090|Almond Topped Muffins|Breakfast you can grab with one hand!|Soft, golden muffins with crunchy almonds.
-212705|2024/05/20/212705|Braided Sweet Bread|It looks hard, but it's just a simple braid!|Soft, fluffy, and golden all over.
-373419|2026/08/30/373419|Soft Dinner Rolls|The bread basket everyone fights over!|Warm, fluffy, and brushed with butter.
-88221|2021/09/11/88221-602915851|Golden Bread Rolls|Fresh rolls beat store-bought every time!|Shiny, golden crust with a soft middle.
-373539|2026/08/31/373539|Rustic Sweet Bread|No fancy tools, just one beautiful loaf!|A crackly, sugary crust with a tender crumb.
-373415|2026/08/30/373415|Homemade Bread Dough|Your hands are the only mixer you need!|Soft, stretchy dough that bakes up golden.
-373418|2026/08/30/373418|Homemade Pasta Dough|Two ingredients, and a rolling pin!|Silky, tender pasta made from scratch.
+9011696|2017/08/30/11696-231758968|Slow Cooker BBQ Ribs|Set these ribs in the morning, and dinner is done!|Tender ribs under a dark, sticky glaze.
+9011631|2017/08/29/11631-231581043|Slow Cooker Honey Glazed Ribs|Your slow cooker can do THIS to ribs!|Sweet, savory, and falling right off the bone.
+9011615|2017/08/29/11615-231571905|Slow Cooker Sticky Ribs|No grill? You can still have ribs tonight!|Glossy, sticky, and fork tender all the way through.
+9219619|2024/07/05/219619|Low and Slow Barbecue Ribs|Eight hours of doing nothing, and this is what you get!|Dark, peppery outside with tender meat inside.
+9210568|2024/05/03/210568|Slow Cooker Ribs and Fries|This plate starts with one slow cooker and zero stress!|Saucy, tender ribs next to crispy golden fries.
+9128130|2022/08/17/128130-740906921|Slow Cooker Pork Roast|This roast slices like butter!|Tender, juicy slices with a deep, savory flavor.
+9011620|2017/08/29/11620-231571928|Slow Cooker Brown Sugar Pork Loin|Pork that never turns out dry? Yes, please!|Juicy slices with a sweet, caramelized edge.
+9014133|2018/02/05/14133-254487725|Slow Cooker Herb Pork Loin|Sunday roast flavor on a busy Tuesday!|Juicy pork loin full of garlic and herbs.
+9082787|2021/07/26/82787-580050833|Slow Cooker Roast Pork Sandwiches|One roast, and lunch is handled all week!|Thick, juicy slices stacked on soft bread.
+9327468|2026/01/13/327468|Slow Cooker Shredded Beef Tacos|Taco night just got so much easier!|Juicy shredded beef with fresh onion and cilantro.
+9291631|2025/07/15/291631|Slow Cooker Chili Cheese Dogs|Game day, one pot, and a very happy crowd!|Meaty chili and melted cheddar over a juicy hot dog.
+9363658|2026/07/12/363658|Slow Cooker Holiday Ham|Free up your oven this holiday!|A shiny, caramelized outside and juicy, tender ham.
+9227132|reel:227132|Slow Cooker Pork Belly|This pork is so tender, you won't need a knife!|Glossy, tender pork in a rich, savory sauce.
+9129579|reel:129579|Slow Cooker Lamb Shanks|This looks fancy, but the slow cooker does it all!|Fall-off-the-bone lamb with sweet cherry tomatoes.
+9210336|2024/05/02/210336|Slow Cooker Beef Stew|The coziest dinner you'll make all winter!|Tender beef, potatoes, carrots, and sweet peas.
+9215595|2024/06/06/215595|Slow Cooker Beef and Potatoes|Two humble ingredients, and one unforgettable dinner!|Fork-tender beef and potatoes in a rich sauce.
+9011661|2017/08/30/11661-231777529|Slow Cooker Lamb Stew|Low heat, a little patience, and wow!|Tender lamb with sweet carrots in a savory gravy.
+9305102|2025/09/19/305102|Slow Cooker Beef and Gravy|Spoon this over mashed potatoes and thank me later!|Tender strips of beef in a dark, glossy gravy.
+9227137|2024/08/18/227137|Slow Cooker Beef Tips|Dump it in, walk away, and come back to this!|Tender bites of beef with a deep, savory flavor.
+9358776|2026/06/16/358776|Slow Cooker Beef Chili|If it's cold outside, make this today!|Hearty beef, beans, and tomato with a gentle kick.
+9396095|2026/12/15/396095|Slow Cooker Bean Stew|Feeding a crowd? This is the one!|Creamy beans simmered in a warm, smoky broth.
+9004565|2016/08/18/4565-179384351|Slow Cooker Chicken Stew|This tastes like a warm hug on a cold night!|Tender chicken in a warm, savory broth.
+9211247|2024/05/09/211247|Slow Cooker Chicken and Peppers|Chicken thighs plus a slow cooker equals magic!|Tender chicken with sweet peppers in a golden sauce.
+9237019|2024/10/19/237019|Slow Cooker Chicken Potato Soup|Got a chilly evening coming? Save this one!|Tender chicken, potatoes, and carrots in a golden broth.
+9228019|2024/08/23/228019|Slow Cooker Tomato Chicken|Five minutes of prep, and dinner cooks itself!|Tender chicken in a rich, savory tomato sauce.
+9153727|2023/03/07/153727-806178024|Slow Cooker Creamy Tomato Chicken|Get the bread ready, because you'll want every drop!|Tender chicken in a rich, creamy tomato sauce.
+9002642|2016/04/02/2642-161442838|Slow Cooker Potato Soup|The simplest soup, and everybody asks for seconds!|Tender potatoes and carrots in a warm broth.
+9012894|2017/11/11/12894-242487544|Slow Cooker Chicken Mushroom Soup|This is how you make the whole house smell amazing!|Tender chicken and mushrooms in a savory broth.
+9382181|2026/10/11/382181|Slow Cooker Mac and Cheese|No boiling, no baking, just this!|A golden top with creamy, cheesy macaroni underneath.
+9004658|2016/08/20/4658-179633575|Slow Cooker Meat Sauce|One pot today, easy pasta all week!|Savory ground beef simmered with sweet tomatoes.
+9339714|2026/03/11/339714|Slow Cooker Spaghetti Sauce|Your spaghetti night deserves a sauce like this!|Rich, meaty sauce and a big handful of cheese.
+9355720|2026/05/31/355720|Slow Cooker Meatballs|Meatballs so tender they fall apart on the fork!|Juicy meatballs in a slow simmered tomato sauce.
+9064901|2021/02/11/64901-511355236|Slow Cooker Chicken Parmesan|All the flavor, and none of the frying mess!|Tender chicken covered in bright tomato sauce.
+9359755|reel:359755|Slow Cooker Chicken Mushroom Pasta|Creamy pasta from a slow cooker? Oh yes!|Tender chicken and mushrooms in a light, creamy sauce.
+9359761|reel:359761|Slow Cooker Tuscan Chicken Pasta|This one gets requested every single week!|Golden chicken, juicy tomatoes, and fresh herbs over pasta.
+9266742|2025/03/22/266742|Slow Cooker Jambalaya|Bring New Orleans home without watching the stove!|Plump shrimp, smoky sausage, and seasoned rice.
+9385599|2026/10/28/385599|Slow Cooker Chicken Enchiladas|Let the slow cooker handle the filling tonight!|Cheesy enchiladas with rice and hearty beans.
+9303831|2025/09/13/303831|Slow Cooker Ramen|Skip the takeout, because this broth is unreal!|Springy noodles, savory broth, and a jammy egg.
+9011643|2017/08/29/11643-231758720|Slow Cooker Beef Curry|If you like big flavor and little effort, watch this!|Tender beef in a warm, creamy curry sauce.
+9375947|2026/09/12/375947|Slow Cooker Eggplant Tomato Stew|Even the picky eaters will go back for more!|Silky eggplant in a thick, rich tomato sauce.
+9045413|2020/07/24/45413-443133585|Slow Cooker Beef and Mushroom Gravy|This is the gravy dreams are made of!|Tender beef and mushrooms over fluffy rice.
+9389582|reel:389582|Slow Cooker Whole Chicken|Yes, a whole chicken in the slow cooker!|Tender, juicy meat with savory vegetables all around.
+9389583|reel:389583|Slow Cooker Turkey Breast|Worried about dry turkey? Not with this trick!|Juicy, herb-crusted slices that carve like a dream.
+9389578|reel:389578|Slow Cooker Garlic Butter Turkey|Garlic butter plus low heat, and just look at it!|Golden and juicy, basted until it shines.
+9389581|reel:389581|Slow Cooker Stuffed Turkey Roll|Wait until you see the inside of this one!|Tender turkey wrapped around a savory herb stuffing.
+9389570|reel:389570|Slow Cooker Apple Crumble|Dessert cooks while you eat dinner!|Bubbling apples under a buttery, crunchy topping.
+9389564|reel:389564|Slow Cooker Sticky Toffee Pudding|Watch that toffee sauce go!|Warm, tender cake soaked in buttery caramel.
+9353572|reel:353572|Slow Cooker Berry Cobbler|Warm cobbler, cold ice cream. Need I say more?|Bubbling berries, melting vanilla, and a honey drizzle.
+9353574|reel:353574|Slow Cooker Hot Fudge Sauce|Homemade hot fudge, and it's this easy!|Warm, glossy chocolate over creamy vanilla ice cream.
+9202246|reel:202246|Slow Cooker Vanilla Pudding|Old-fashioned pudding with no stirring at the stove!|Silky vanilla cream with fresh, sweet blueberries.
+9389558|reel:389558|Slow Cooker Hot Chocolate|Make one big batch, and let everyone help themselves!|Rich cocoa piled high with whipped cream and marshmallows.
+9387363|reel:387363|Slow Cooker Spiced Cocoa|Snowy nights were made for this!|Warm, chocolatey, and finished with a swirl of cream.
+9394378|2026/12/09/394378|Slow Cooker Marshmallow Cocoa|Movie night just found its favorite drink!|Creamy, steamy cocoa with soft, melting marshmallows.
+9389562|reel:389562|Slow Cooker Brownies|Brownies in a slow cooker? You have to try it!|Fudgy, chewy brownies under a river of warm chocolate.
+9373543|2026/08/31/373543|Slow Cooker Chocolate Cake|The most moist chocolate cake you'll ever make!|Deep, soft, and seriously chocolatey.
+9389560|reel:389560|Slow Cooker Chocolate Fondue|Plug it in, melt it down, and start dipping!|Juicy strawberries dipped in smooth, glossy chocolate.
+9367301|reel:367301|Slow Cooker Lemon Thyme Cake|Nobody will believe this came from a slow cooker!|Soft, buttery, and finished with fresh thyme.
+9373533|2026/08/31/373533|Slow Cooker Lemon Cake|Bright, sunny, and so simple to make!|Tender, buttery cake with fresh lemon.
+9357745|2026/06/10/357745|Slow Cooker Cinnamon Rolls|Wake up to the smell of these!|Soft, gooey swirls with sweet, creamy icing.
+9373534|2026/08/31/373534|Slow Cooker Almond Cake|Your coffee has been waiting for this cake!|Soft cake under crunchy, golden almonds.
+9389568|reel:389568|Slow Cooker Fruitcake|I promise, this is a fruitcake people actually want!|Moist, spiced, and covered in snowy white icing.
+9389584|reel:389584|Slow Cooker Herb Turkey|Holiday turkey, and your oven stays free!|Juicy, tender meat with butter and fresh herbs.

@@ -5,6 +5,7 @@ from kokoro_onnx import Kokoro
 
 VOICE = "af_bella"
 CTA = "Want the full recipe? It's in the first comment below!"
+REELS = "https://github.com/omarelazri2007-source/food-reels/releases/download/reels/"
 OUT = pathlib.Path("out"); OUT.mkdir(exist_ok=True)
 
 def run(*a):
@@ -22,7 +23,9 @@ def voice(k, lines, wav):
 
 def render(k, item):
     n = item["id"]; src, wav, dst = OUT / f"{n}.src.mp4", OUT / f"{n}.wav", OUT / f"{n}.mp4"
-    for size in ("large", "medium"):
+    if item["path"].startswith("reel:"):  # A finished reel gets a new voice.
+        run("curl", "-fsSL", "--retry", "3", "-o", src, f"{REELS}{item['path'][5:]}.mp4")
+    for size in () if src.exists() else ("large", "medium"):
         try:
             run("curl", "-fsSL", "--retry", "3", "-A", "Mozilla/5.0", "-o", src, f"https://cdn.pixabay.com/video/{item['path']}_{size}.mp4"); break
         except subprocess.CalledProcessError:
