@@ -1,0 +1,48 @@
+flowham1|Slow Cooker Honey Glazed Ham|Eight-pound spiral ham. One cup brown sugar. Half cup honey.|s
+flowribs1|Slow Cooker BBQ Ribs|Three pounds ribs. Half cup brown sugar. Two cups barbecue sauce.|q
+flowlava1|Slow Cooker Chocolate Lava Cake|One box chocolate cake mix. Three eggs. Two cups chocolate chips.|d
+7011696|Slow Cooker BBQ Ribs|Three pounds ribs. One cup barbecue sauce. Half cup brown sugar.|q
+7011631|Slow Cooker Honey Glazed Ribs|Three pounds ribs. Half cup honey. Quarter cup soy sauce.|q
+7011615|Slow Cooker Sticky Ribs|Two pounds ribs. One cup barbecue sauce. Two tablespoons sesame seeds.|q
+7219619|Slow Cooker Dry Rub Ribs|Four pounds ribs. Quarter cup brown sugar. Two tablespoons smoked paprika.|q
+7210568|Slow Cooker Ribs and Fries|Two pounds ribs. One cup barbecue sauce. One pound fries.|q
+7011620|Slow Cooker Brown Sugar Pork Loin|Three pounds pork loin. Half cup brown sugar. Two tablespoons mustard.|q
+7082787|Slow Cooker Roast Pork Sandwiches|Three pounds pork roast. Two tablespoons black pepper. Eight slices bread.|q
+7327468|Slow Cooker Shredded Beef Tacos|Three pounds beef chuck. One cup salsa. One cup fresh cilantro.|q
+7291631|Slow Cooker Chili Cheese Dogs|One pound ground beef. One can kidney beans. Two cups shredded cheddar.|q
+7363658|Slow Cooker Holiday Ham|One eight-pound ham. One cup brown sugar. Half cup honey.|q
+7227132|Slow Cooker Pork Belly|Two pounds pork belly. Half cup soy sauce. Quarter cup brown sugar.|q
+7210336|Slow Cooker Beef Stew|Two pounds beef. Four potatoes. Three carrots. One cup peas.|s
+7215595|Slow Cooker Beef and Potatoes|Two pounds beef. One pound potatoes. Half cup black olives.|s
+7011661|Slow Cooker Lamb Stew|Two pounds lamb. Four carrots. Three celery stalks.|s
+7305102|Slow Cooker Beef and Gravy|Two pounds beef. Two cups beef broth. One packet gravy mix.|s
+7227137|Slow Cooker Beef Tips|Two pounds beef tips. One onion. Two cups beef broth.|s
+7358776|Slow Cooker Beef Chili|Two pounds ground beef. Two cans beans. One can tomatoes.|s
+7004565|Slow Cooker Chicken Stew|Two pounds chicken. Four cups broth. One cup green onions.|s
+7228019|Slow Cooker Tomato Chicken|Two pounds chicken. Two cups tomato sauce. One onion.|s
+7002642|Slow Cooker Potato Soup|Two pounds potatoes. Three carrots. Four cups broth.|s
+7004658|Slow Cooker Meat Sauce|One pound ground beef. Two cups cherry tomatoes. One cup green olives.|s
+7339714|Slow Cooker Spaghetti Sauce|One pound ground beef. Two cans tomatoes. One cup parmesan.|s
+7355720|Slow Cooker Meatballs|Two pounds meatballs. Three cups marinara. One pound spaghetti.|s
+7064901|Slow Cooker Chicken in Tomato Sauce|Two pounds chicken breast. Two cups tomato sauce. One cup lettuce.|s
+7359755|Slow Cooker Chicken Mushroom Pasta|Two pounds chicken. Two cups mushrooms. One pound spaghetti.|s
+7359761|Slow Cooker Tuscan Chicken Pasta|Two pounds chicken. One cup cherry tomatoes. One pound spaghetti.|s
+7266742|Slow Cooker Jambalaya|One pound shrimp. One pound sausage. Two cups rice.|s
+7303831|Slow Cooker Ramen|Two pounds chicken. Six cups broth. One pound ramen noodles. Four eggs.|s
+7375947|Slow Cooker Eggplant Tomato Stew|Two eggplants. Three cups crushed tomatoes. One onion.|s
+7389583|Slow Cooker Turkey Breast|One five-pound turkey breast. Half cup butter. Two tablespoons fresh herbs.|s
+7389581|Slow Cooker Stuffed Turkey Roll|Three pounds turkey breast. Two cups stuffing. One cup cranberries.|s
+7389570|Slow Cooker Apple Crumble|Six apples. One cup oats. One cup brown sugar.|d
+7389564|Slow Cooker Sticky Toffee Pudding|Two cups dates. One cup brown sugar. Two cups toffee sauce.|d
+7353572|Slow Cooker Berry Cobbler|Four cups berries. One box cake mix. Quarter cup honey.|d
+7353574|Slow Cooker Hot Fudge Sauce|Two cups chocolate chips. One cup cream. One pint vanilla ice cream.|d
+7202246|Slow Cooker Vanilla Pudding|Four cups milk. Half cup sugar. One cup blueberries.|d
+7389558|Slow Cooker Hot Chocolate|Six cups milk. Two cups chocolate chips. Two cups marshmallows.|d
+7387363|Slow Cooker Spiced Cocoa|Six cups milk. Half cup cocoa powder. One cup whipped cream.|d
+7394378|Slow Cooker Marshmallow Cocoa|Six cups milk. Half cup cocoa powder. Two cups marshmallows.|d
+7389562|Slow Cooker Brownies|One box brownie mix. Two eggs. One cup hot fudge.|d
+7373543|Slow Cooker Chocolate Cake|One box chocolate cake mix. Three eggs. Half cup hazelnuts.|d
+7389560|Slow Cooker Chocolate Fondue|Three cups chocolate chips. One cup cream. One pound strawberries.|d
+7367301|Slow Cooker Lemon Thyme Cake|Two cups flour. One cup butter. Two lemons.|d
+7373533|Slow Cooker Lemon Cake|One box lemon cake mix. Three eggs. Two lemons.|d
+7373534|Slow Cooker Almond Cake|Two cups flour. Three eggs. One cup sliced almonds.|d
